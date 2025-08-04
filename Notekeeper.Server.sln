@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1. Apresentação", "1. Apresentação", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2. Distribuição", "2. Distribuição", "{E7E5E0F1-5C88-4CAB-BB29-D36A39274273}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4. Domínio", "4. Domínio", "{ACF02909-4DBF-4544-8D2D-AF8D1CE4733E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "5.Infraestrutura", "5.Infraestrutura", "{36608B3E-EAAC-4C45-9F0B-BFF3C84F7592}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3. Aplicação", "3. Aplicação", "{9D7C7839-CA0B-443B-AF9B-4F804EF6DA8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notekeeper.Domínio", "Notekeeper.Domínio\Notekeeper.Domínio.csproj", "{519D138A-3364-4D96-848B-615EB9CF6F8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notekeeper.Aplicação", "Notekeeper.Aplicação\Notekeeper.Aplicação.csproj", "{46C13993-3A03-4325-A885-093889A0CE09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notekeeper.Infra", "Notekeeper.Infra\Notekeeper.Infra.csproj", "{DCD96654-6946-4E58-A5B5-8768808209BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{519D138A-3364-4D96-848B-615EB9CF6F8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{519D138A-3364-4D96-848B-615EB9CF6F8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{519D138A-3364-4D96-848B-615EB9CF6F8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{519D138A-3364-4D96-848B-615EB9CF6F8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46C13993-3A03-4325-A885-093889A0CE09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46C13993-3A03-4325-A885-093889A0CE09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46C13993-3A03-4325-A885-093889A0CE09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46C13993-3A03-4325-A885-093889A0CE09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCD96654-6946-4E58-A5B5-8768808209BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCD96654-6946-4E58-A5B5-8768808209BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCD96654-6946-4E58-A5B5-8768808209BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCD96654-6946-4E58-A5B5-8768808209BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{519D138A-3364-4D96-848B-615EB9CF6F8B} = {ACF02909-4DBF-4544-8D2D-AF8D1CE4733E}
+		{46C13993-3A03-4325-A885-093889A0CE09} = {9D7C7839-CA0B-443B-AF9B-4F804EF6DA8B}
+		{DCD96654-6946-4E58-A5B5-8768808209BC} = {36608B3E-EAAC-4C45-9F0B-BFF3C84F7592}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {475ECFD3-DA6B-493F-92BC-AB1031FEC61B}
+	EndGlobalSection
+EndGlobal
